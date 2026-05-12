@@ -2,6 +2,10 @@
 
 A C++ library implementing the rational Arnoldi algorithm for computing orthonormal bases of rational Krylov spaces. Supports sequential and MPI/OpenMP parallel execution. Code by Mario Berljafa.
 
+For details on the algorithm, see 
+
+   M. Berljafa and S. Güttel. Parallelization of the rational Arnoldi algorithm. SIAM Journal on Scientific Computing, 39 (5): S197–S221, 2017. https://doi.org/10.1137/16M1079178 
+
 ## Requirements
 
 - Intel oneAPI (icpx compiler, MKL)
